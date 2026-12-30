@@ -1,0 +1,3 @@
+plugins{id "com.android.application"}
+android{namespace "com.example.quran"; compileSdk 34
+defaultConfig{applicationId "com.example.quran"; minSdk 21; targetSdk 34; versionCode 1; versionName "1.0"}}
