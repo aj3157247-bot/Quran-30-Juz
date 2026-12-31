@@ -27,4 +27,4 @@ if(get('d'))document.body.classList.add('dark');T.value=get('t')||'mk';const H=d
 H.onclick=()=>{list=[];J.value=S.value=Q.value='';scrollTo(0,0);M.innerHTML='<div id="G"></div>';JZ.forEach((s,i)=>{const b=document.createElement('button');b.textContent='جزء '+(i+1);b.onclick=()=>{J.value=i;J.onchange()};G.append(b)})};H.onclick();
 const about=document.createElement('button');about.textContent='درباره';document.querySelector('header').append(about);
 about.onclick=()=>{list=[];M.innerHTML='<article><h3>قرآن کریم — نسخه ۱.۱</h3><p>متن عربی با ترجمه فارسی مکارم شیرازی، فولادوند و انصاریان. بدون نیاز به اینترنت.</p><p>سازنده: <b dir="ltr">Abdullah Jafari</b></p><p>تماس: <a dir="ltr" href="mailto:abdullahjafari712@gmail.com?subject=Quran%20App">abdullahjafari712@gmail.com</a></p><p>پیشنهاد یا اشتباهی دیدید، ایمیل بفرستید.</p></article><h3>منابع</h3><p><a href="https://tanzil.net">Tanzil Project — tanzil.net</a></p><pre dir="ltr"></pre>';M.lastChild.textContent=['ar','mk','fo','an'].map(k=>D[k+'_n']).join('\n\n')};
-</script></html>
+</script><script src="quran-data.js"></script><script src="reader.js"></script></html>
