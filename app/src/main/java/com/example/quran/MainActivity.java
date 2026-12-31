@@ -6,9 +6,14 @@ import android.webkit.WebViewClient;
 import android.content.Intent;
 import android.net.Uri;
 public class MainActivity extends Activity {
+  private WebView web;
+  @Override public void onBackPressed() {
+    web.evaluateJavascript("window.closeP&&closeP()", r -> { if (!"true".equals(r)) finish(); });
+  }
   @Override protected void onCreate(Bundle b) {
     super.onCreate(b);
     WebView w = new WebView(this);
+    web = w;
     w.getSettings().setJavaScriptEnabled(true);
     w.getSettings().setDomStorageEnabled(true);
     w.setWebViewClient(new WebViewClient() {
